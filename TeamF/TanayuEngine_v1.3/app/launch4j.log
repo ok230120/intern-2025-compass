@@ -1,0 +1,198 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.023.000
+Java max ver:	1.025.000
+Substitute:	JAVA_HOME = C:\Program Files\Zulu\zulu-23
+Substitute:	PATH = C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+JRE paths:	C:\Program Files\Zulu\zulu-23;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\PlasticSCM5\server;C:\Program Files\PlasticSCM5\client;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\gradle-9.0.0\bin;C:\Program Files\Zulu\zulu-23\bin;C:\Users\hayat\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Zulu\zulu-23\bin
+Check launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe (OK)
+Version string: 1.023.000_002 / 64-Bit (OK)
+Main class:	org.example.engine.App
+Info:		Classpath not defined.
+Launcher:	C:\Program Files\Zulu\zulu-23\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\ths30197\javafx\intern-2025-output\Game\TeamF\TanayuEngine_v1.3\app\app.exe" org.example.engine.App
+Args length:	120/32768 chars
+Exit code:	0

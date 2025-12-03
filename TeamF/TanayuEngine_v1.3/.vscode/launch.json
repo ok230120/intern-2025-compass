@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "HostMain",
+      "request": "launch",
+      "mainClass": "net.HostMain",
+      "console": "externalTerminal"
+    },
+    {
+      "type": "java",
+      "name": "ClientMain (localhost)",
+      "request": "launch",
+      "mainClass": "net.ClientMain",
+      "args": "127.0.0.1",
+      "console": "externalTerminal"
+    },
+    {
+      "type": "java",
+      "name": "HostHarness",
+      "request": "launch",
+      "mainClass": "net.HostHarness",
+      "console": "externalTerminal"
+    },
+    {
+      "type": "java",
+      "name": "ClientHarness (localhost)",
+      "request": "launch",
+      "mainClass": "net.ClientHarness",
+      "args": "127.0.0.1",
+      "console": "externalTerminal"
+    }
+  ]
+}
